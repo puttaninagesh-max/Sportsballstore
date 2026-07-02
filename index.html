@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportsBallStore — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span>⚽</span> SportsBallStore</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html" class="cart-link">🛒 Cart <span id="cart-count" class="cart-badge" style="display:none">0</span></a>
+        <a href="profile.html" id="profile-link" style="display:none">Profile</a>
+        <a href="login.html" id="login-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Every Ball. Every Sport.</h1>
+      <p>Premium sports balls for athletes, teams, and weekend warriors. Free shipping on orders over $50.</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-accent">Shop Now</a>
+        <a href="products.html" class="btn btn-outline">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <p class="section-subtitle">Our most popular picks this season</p>
+      <div id="featured-products" class="product-grid"></div>
+
+      <div class="features">
+        <div class="feature-card">
+          <div class="icon">🚚</div>
+          <h3>Free Shipping</h3>
+          <p>On all orders over $50. Fast delivery nationwide.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">✅</div>
+          <h3>Quality Guaranteed</h3>
+          <p>Official-size balls built for performance and durability.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">💳</div>
+          <h3>Secure Checkout</h3>
+          <p>Safe and simple payment process every time.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <strong>SportsBallStore</strong>. All rights reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => renderFeaturedProducts("featured-products", 4));
+  </script>
+</body>
+</html>
